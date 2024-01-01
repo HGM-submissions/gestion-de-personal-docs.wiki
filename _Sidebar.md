@@ -1,4 +1,4 @@
-# Table of Contents
+# Tabla de Contenido
 
 1. [Documentación General del Proyecto](#documentación-general-del-proyecto)
     1. [Introducción del Proyecto](#introducción-del-proyecto)
