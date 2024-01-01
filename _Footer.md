@@ -1,7 +1,7 @@
 ---
 
-**Contribute:** If you'd like to contribute to this project, please check the [Contributing Guidelines](link-to-contributing-guidelines).
+**Contribuir:** Si deseas contribuir a este proyecto, por favor revisa las [Directrices de Contribución](link-to-contributing-guidelines).
 
-**License:** This project is licensed under the [MIT License](link-to-license).
+**Licencia:** Este proyecto está bajo la [Licencia MIT](link-to-license).
 
-**Contact:** For questions or support, reach out to [email@example.com](mailto:email@example.com).
+**Contacto:** Para preguntas o soporte, contáctanos en [email@example.com](mailto:email@example.com).
