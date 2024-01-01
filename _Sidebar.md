@@ -2,9 +2,9 @@
 
 1. [Documentación General del Proyecto](documentación-general-del-proyecto)
     1. [Introducción del Proyecto](documentación-general-del-proyecto#introducción-del-proyecto)
-    2. [Arquitectura del Sistema](#arquitectura-del-sistema)
-    3. [Requisitos del Sistema](#requisitos-del-sistema)
-    4. [Diseño del Sistema](#diseño-del-sistema)
+    2. [Arquitectura del Sistema](documentación-general-del-proyecto#arquitectura-del-sistema)
+    3. [Requisitos del Sistema](documentación-general-del-proyecto#requisitos-del-sistema)
+    4. [Diseño del Sistema](documentación-general-del-proyecto#diseño-del-sistema)
 2. [Documentación Técnica](documentación-técnica)
     1. [Código Fuente](#código-fuente)
     2. [Base de Datos](#base-de-datos)
