@@ -1,4 +1,4 @@
-¡Bienvenido a la wiki de Gestion de Personal Docs!
+¡Bienvenido a la wiki de Gestion de Personal!
 
 Estamos encantados de darte la bienvenida a esta plataforma donde encontrarás información valiosa y detallada sobre la gestión de personal en nuestro entorno. Aquí, reunimos recursos esenciales, documentación detallada y guías prácticas para ayudarte a navegar por los aspectos clave de la gestión de personal en nuestro contexto específico.
 
