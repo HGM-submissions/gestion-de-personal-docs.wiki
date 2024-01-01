@@ -1,8 +1,5 @@
 
-
 # Tabla de Contenido
-
-Home(Gestión-de-Personal-Home)
 
 1. [Documentación General del Proyecto](documentación-general-del-proyecto)
     1. [Introducción del Proyecto](documentación-general-del-proyecto#introducción-del-proyecto)
