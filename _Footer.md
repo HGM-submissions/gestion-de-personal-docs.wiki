@@ -1,6 +1,6 @@
 ---
 
-**Contribuir:** Si deseas contribuir a este proyecto, por favor revisa las [Directrices de Contribución](link-to-contributing-guidelines).
+**Contribuir:** Si deseas contribuir a este proyecto, por favor revisa las [Directrices de Contribución](directrices-de-contribución).
 
 **Licencia:** Este proyecto está bajo la [Licencia MIT](link-to-license).
 
