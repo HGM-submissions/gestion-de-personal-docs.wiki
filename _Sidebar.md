@@ -16,7 +16,7 @@
     2. [Monitoreo y Mantenimiento](documentación-de-despliegue#monitoreo-y-mantenimiento)
 4. [Entregables y Cronograma](entregables-y-cronograma)
     1. [Lista de Entregables](entregables-y-cronograma#lista-de-entregables)
-    2. [Cronograma de Entregas]entregables-y-cronograma(#cronograma-de-entregas)
+    2. [Cronograma de Entregas](entregables-y-cronograma#cronograma-de-entregas)
 5. [Soporte y Capacitación](soporte-y-capacitación)
     1. [Soporte Técnico](soporte-y-capacitación)#soporte-técnico)
     2. [Capacitación (si aplica)](soporte-y-capacitación)#capacitación-si-aplica)
