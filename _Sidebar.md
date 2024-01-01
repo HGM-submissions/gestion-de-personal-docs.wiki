@@ -1,6 +1,6 @@
 # Tabla de Contenido
 
-1. [Documentación General del Proyecto](#documentación-general-del-proyecto)
+1. [Documentación General del Proyecto](documentación-general-del-proyecto)
     1. [Introducción del Proyecto](#introducción-del-proyecto)
     2. [Arquitectura del Sistema](#arquitectura-del-sistema)
     3. [Requisitos del Sistema](#requisitos-del-sistema)
