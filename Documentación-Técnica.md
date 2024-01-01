@@ -9,7 +9,7 @@
 - Diseño del esquema de la base de datos.
 - Scripts de creación y actualización de la base de datos.
 
-## API (si aplica)
+## API
 - Documentación de la API.
 - Endpoints y métodos disponibles.
 - Ejemplos de solicitudes y respuestas.
