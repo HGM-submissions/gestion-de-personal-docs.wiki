@@ -1,9 +1,10 @@
 # Documentación General del Proyecto
 
 ## Introducción del Proyecto
-- Descripción del Proyecto
-- Objetivos y metas.
-- Alcance del proyecto.
+- Descripción.
+- Objetivos.
+- Tecnologías Utilizadas.
+- Beneficios Esperados.
 
 
 ***
