@@ -1,1 +1,4 @@
-Requisitos del Sistema con sus respectivas páginas
+## Requisitos del Sistema
+- Especificación de requisitos funcionales.
+- Especificación de requisitos no funcionales.
+- Casos de uso y escenarios.
