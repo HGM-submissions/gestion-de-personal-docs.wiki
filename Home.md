@@ -1,6 +1,6 @@
-¡Bienvenido a la wiki de Gestion de Personal!
+¡Bienvenido a la wiki de Gestión de Personal!
 
-Estamos encantados de darte la bienvenida a esta plataforma donde encontrarás información valiosa y detallada sobre la gestión de personal en nuestro entorno. Aquí, reunimos recursos esenciales, documentación detallada y guías prácticas para ayudarte a navegar por los aspectos clave de la gestión de personal en nuestro contexto específico.
+Estamos encantados de darte la bienvenida a esta plataforma donde encontrarás información valiosa y detallada sobre la aplicación web para la gestión de personal en el Hospital General de Medellín. Aquí, reunimos recursos esenciales, documentación detallada y guías prácticas para ayudarte a navegar por los aspectos clave del proyecto gestión de personal.
 
 ### Explorando la Wiki
 
