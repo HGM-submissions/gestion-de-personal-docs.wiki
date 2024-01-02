@@ -16,4 +16,3 @@
 - **Estrategias de copia de seguridad y restauración:**
   Descripción de las estrategias implementadas para la realización de copias de seguridad periódicas, así como las instrucciones para la restauración del sistema en caso de eventos no deseados.
 
-Este documento proporciona información esencial para asegurar una implementación exitosa y un mantenimiento efectivo del sistema en un entorno de producción. Sigue los enlaces para obtener detalles completos sobre cada aspecto del despliegue. ¡Gracias por contribuir al éxito continuo de nuestro proyecto de gestión de personal hospitalario!
