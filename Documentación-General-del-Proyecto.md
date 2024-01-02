@@ -11,19 +11,6 @@ Bienvenido a la documentación general del proyecto de la **Aplicación Web para
 La arquitectura del sistema se ha diseñado cuidadosamente para garantizar la eficiencia y la escalabilidad. Para obtener detalles sobre la estructura técnica, los componentes clave y las interacciones entre los módulos, consulta la sección dedicada a la [Arquitectura del Sistema](Arquitectura-Del-Sistema).
 
 ---
-# Documentación General del Proyecto
-
-## [Introducción del Proyecto](Introducción-Del-Proyecto)
-
-Bienvenido a la documentación general del proyecto de la **Aplicación Web para la Gestión de Personal Hospitalario**. Aquí encontrarás información detallada sobre los objetivos, tecnologías utilizadas y beneficios esperados de este sistema innovador diseñado para optimizar la gestión de recursos humanos en entornos hospitalarios.
-
----
-
-## [Arquitectura del Sistema](Arquitectura-Del-Sistema)
-
-La arquitectura del sistema se ha diseñado cuidadosamente para garantizar la eficiencia y la escalabilidad. Para obtener detalles sobre la estructura técnica, los componentes clave y las interacciones entre los módulos, consulta la sección dedicada a la [Arquitectura del Sistema](Arquitectura-Del-Sistema).
-
----
 
 ## [Requisitos del Sistema](Requisitos-Del-Sistema)
 
