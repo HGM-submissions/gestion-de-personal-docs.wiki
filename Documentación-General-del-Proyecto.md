@@ -6,9 +6,9 @@ Bienvenido a la documentación general del proyecto de la **Aplicación Web para
 
 ---
 
-## [Arquitectura del Sistema](https://github.com/HGM-submissions/gestion-de-personal-docs/wiki/documentaci%C3%B3n-general-del-proyecto#arquitectura-del-sistema)
+## [Arquitectura del Sistema](Arquitectura-Del-Sistema)
 
-La arquitectura del sistema se ha diseñado cuidadosamente para garantizar la eficiencia y la escalabilidad. Para obtener detalles sobre la estructura técnica, los componentes clave y las interacciones entre los módulos, consulta la sección dedicada a la [Arquitectura del Sistema](https://github.com/HGM-submissions/gestion-de-personal-docs/wiki/documentaci%C3%B3n-general-del-proyecto#arquitectura-del-sistema).
+La arquitectura del sistema se ha diseñado cuidadosamente para garantizar la eficiencia y la escalabilidad. Para obtener detalles sobre la estructura técnica, los componentes clave y las interacciones entre los módulos, consulta la sección dedicada a la [Arquitectura del Sistema](Arquitectura-Del-Sistema).
 
 ---
 
