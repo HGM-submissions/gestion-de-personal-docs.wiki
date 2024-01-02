@@ -1,5 +1,5 @@
 ## Código Fuente
-- Estructura del código.
+- # Estructura del código.
 
 ```bash
 .
@@ -92,5 +92,44 @@
 └── tsconfig.json
 ```
 
-- Convenciones de nomenclatura.
-- Comentarios relevantes en el código.
+---
+
+- # Convenciones de Nomenclatura
+
+En este proyecto, se siguen las siguientes convenciones de nomenclatura para garantizar coherencia y legibilidad en el código:
+
+## Estructura de Directorios
+
+- Los nombres de los directorios se escriben en minúsculas y utilizan guiones bajos para separar palabras, siguiendo el estilo snake_case. Por ejemplo: `applications`, `components`, `dashboards`, `registro`, `status`.
+
+## Archivos
+
+- Los nombres de archivos se escriben en minúsculas y también utilizan guiones bajos para separar palabras. Se sigue el estilo snake_case. Por ejemplo: `_app.tsx`, `index.tsx`, `next.config.js`.
+
+## Componentes
+
+- Los nombres de los componentes se escriben en PascalCase. Por ejemplo: `HospitalStaffEdition`, `QuickStaffEdition`, `PageTitleWrapper`.
+
+## Contextos
+
+- Los archivos de contexto siguen el estilo PascalCase. Por ejemplo: `SidebarContext.tsx`.
+
+## Modelos
+
+- Los nombres de los modelos se escriben en camelCase. Por ejemplo: `crypto_order.ts`.
+
+## Servicios
+
+- Los servicios y utilidades se escriben en camelCase. Por ejemplo: `apiConfig.ts`, `employeeService.ts`.
+
+## Temas y Estilos
+
+- Los archivos relacionados con temas y estilos siguen el estilo snake_case. Por ejemplo: `base.ts`, `ThemeProvider.tsx`.
+
+---
+
+- # Comentarios Relevantes en el Código
+
+Se han incluido comentarios relevantes en el código para explicar la lógica, funcionalidad o decisiones específicas de implementación. Estos comentarios estratégicos proporcionan claridad sobre aspectos importantes del código.
+
+Asegúrate de seguir estas convenciones al agregar nuevas funcionalidades o realizar modificaciones en el código. Los comentarios juegan un papel clave en la comprensión y mantenimiento del código a lo largo del tiempo. ¡Gracias por mantener la coherencia en la estructura y estilo del código!
