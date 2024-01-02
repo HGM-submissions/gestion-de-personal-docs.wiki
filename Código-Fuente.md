@@ -132,4 +132,3 @@ En este proyecto, se siguen las siguientes convenciones de nomenclatura para gar
 
 Se han incluido comentarios relevantes en el código para explicar la lógica, funcionalidad o decisiones específicas de implementación. Estos comentarios estratégicos proporcionan claridad sobre aspectos importantes del código.
 
-Asegúrate de seguir estas convenciones al agregar nuevas funcionalidades o realizar modificaciones en el código. Los comentarios juegan un papel clave en la comprensión y mantenimiento del código a lo largo del tiempo. ¡Gracias por mantener la coherencia en la estructura y estilo del código!
