@@ -3,7 +3,7 @@
 ## Código Fuente
 - Estructura del código.
 
-'''sh
+
 .
 ├── LICENSE
 ├── next.config.js
@@ -92,7 +92,7 @@
 │       ├── schemes
 │       └── ThemeProvider.tsx
 └── tsconfig.json
-'''
+
 
 - Convenciones de nomenclatura.
 - Comentarios relevantes en el código.
