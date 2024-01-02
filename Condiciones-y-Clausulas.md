@@ -2,12 +2,6 @@
 
 ## [Términos y Condiciones](Términos-y-Condiciones)
 
-- **Detalles sobre la duración del contrato:**
-  Especificaciones sobre la duración temporal del contrato, incluyendo fechas de inicio y finalización.
-
-- **Condiciones de pago:**
-  Descripción detallada de las condiciones financieras asociadas al proyecto, incluyendo plazos de pago y métodos aceptados.
-
 - **Garantías y responsabilidades:**
   Establecimiento de garantías y asignación de responsabilidades entre las partes involucradas en el proyecto.
 
