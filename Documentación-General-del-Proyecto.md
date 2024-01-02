@@ -4,6 +4,10 @@
 - Descripción del Proyecto
 - Objetivos y metas.
 - Alcance del proyecto.
+
+
+***
+
 **Introducción al Proyecto: Aplicación Web para la Gestión de Personal Hospitalario**
 
 ---
