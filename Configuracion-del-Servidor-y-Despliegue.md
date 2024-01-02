@@ -41,5 +41,3 @@ Realiza pruebas posteriores al despliegue para verificar que la aplicación se e
 ### 5. Monitoreo Continuo
 
 Implementa un sistema de monitoreo continuo para supervisar el rendimiento y la disponibilidad de la aplicación en tiempo real. Configura alertas para detectar cualquier problema de manera proactiva.
-
-Siga estas instrucciones detalladas para garantizar una configuración del servidor y un despliegue efectivo de la aplicación. Si surge algún problema durante el proceso, revisa los comentarios y recursos relevantes en el código, así como la documentación técnica para obtener ayuda adicional. ¡Gracias por tu dedicación al éxito de nuestro proyecto!
