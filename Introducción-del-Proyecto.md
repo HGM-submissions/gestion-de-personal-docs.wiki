@@ -1,5 +1,5 @@
 
-**Introducción al Proyecto: Aplicación Web para la Gestión de Personal Hospitalario**
+**Introducción al Proyecto: Aplicación Web para la Gestión de Personal**
 
 ---
 
@@ -12,7 +12,7 @@
 
 ## Descripción del Proyecto
 
-La Aplicación Web para la Gestión de Personal Hospitalario es una solución integral diseñada para optimizar la administración de recursos humanos en entornos hospitalarios. Este sistema proporcionará herramientas esenciales para la gestión eficiente del personal médico, de enfermería y de apoyo, incorporando módulos clave como Registro de Personal, Gestión de Cuadros de Turnos y Sistema de Notificaciones.
+La Aplicación Web para la Gestión de Personal es una solución integral diseñada para optimizar la administración de recursos humanos en el entorno del Hospital General de Medellín (HGM). Este sistema proporcionará herramientas esenciales para la gestión eficiente del personal médico, de enfermería y de apoyo, incorporando módulos clave como Registro de Personal, Gestión de Cuadros de Turnos y Sistema de Notificaciones.
 
 ## Objetivos del Proyecto
 
