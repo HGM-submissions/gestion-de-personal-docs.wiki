@@ -35,8 +35,3 @@ La aplicación se desarrollará cumpliendo con las regulaciones y normativas apl
 - Colaborar en la planificación y programación de entregas y actualizaciones.
 - Mantener una comunicación abierta para abordar cualquier cambio en los requisitos del proyecto.
 - Cumplir con los pagos según lo acordado en los términos de pago establecidos.
-
-## Cambios y Actualizaciones
-
-Cualquier cambio en los términos y condiciones, así como en las responsabilidades y garantías, requerirá el consentimiento mutuo por escrito de ambas partes. Las actualizaciones serán comunicadas de manera oportuna y se reflejarán en la documentación del proyecto.
-
