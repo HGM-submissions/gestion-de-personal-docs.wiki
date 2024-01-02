@@ -36,5 +36,3 @@ Programa tareas de mantenimiento proactivo, como actualizaciones de seguridad, p
 ### 6. Documentación y Capacitación
 
 Documenta procedimientos de monitoreo y proporciona capacitación al equipo de operaciones para garantizar un uso efectivo de las herramientas y la interpretación correcta de las métricas.
-
-Sigue estas instrucciones detalladas para establecer un sistema de monitoreo efectivo en el entorno de producción. Si encuentras algún problema durante el proceso, revisa los comentarios y recursos relevantes en el código, así como la documentación técnica para obtener ayuda adicional. ¡Gracias por contribuir al mantenimiento saludable de nuestro sistema!
