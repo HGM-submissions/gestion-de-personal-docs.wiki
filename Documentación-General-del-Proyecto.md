@@ -1,7 +1,7 @@
 # Documentación General del Proyecto
 
 ## Introducción del Proyecto
-- Descripción general del proyecto.(Descripción-del-Proyecto)
+- [Descripción-del-Proyecto](##Descripción-del-Proyecto)
 - Objetivos y metas.
 - Alcance del proyecto.
 **Introducción al Proyecto: Aplicación Web para la Gestión de Personal Hospitalario**
