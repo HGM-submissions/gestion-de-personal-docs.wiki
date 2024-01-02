@@ -1,7 +1,7 @@
 # Documentación General del Proyecto
 
 ## Introducción del Proyecto
-- [Descripción-del-Proyecto](##Descripción-del-Proyecto)
+- Descripción del Proyecto
 - Objetivos y metas.
 - Alcance del proyecto.
 **Introducción al Proyecto: Aplicación Web para la Gestión de Personal Hospitalario**
@@ -52,7 +52,6 @@ El proyecto utilizará las siguientes tecnologías:
 
 - **Comunicación Efectiva:** El sistema de notificaciones garantizará una comunicación efectiva, mejorando la coordinación y minimizando malentendidos.
 
-Este proyecto se propone como una solución completa y adaptable a las demandas específicas de la gestión de personal en entornos hospitalarios, contribuyendo a una operación más eficiente y a una atención médica de calidad.
 
 ## Arquitectura del Sistema
 - Diagrama de arquitectura.
