@@ -92,7 +92,7 @@
 │       ├── schemes
 │       └── ThemeProvider.tsx
 └── tsconfig.json
-
+```
 
 - Convenciones de nomenclatura.
 - Comentarios relevantes en el código.
