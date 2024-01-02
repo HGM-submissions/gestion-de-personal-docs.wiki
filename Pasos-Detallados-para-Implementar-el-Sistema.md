@@ -1,7 +1,3 @@
-# Instrucciones de Implementación
-
-Guía para la implementación del sistema de la aplicación web de Gestión de Personal Hospitalario en un entorno de producción. A continuación, se detallan los pasos necesarios para llevar a cabo este proceso de manera exitosa.
-
 ## Pasos Detallados
 
 ### 1. Preparación del Entorno
