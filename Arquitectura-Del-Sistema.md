@@ -1,0 +1,1 @@
+Arquitectura del sistema con sus respectivas páginas
