@@ -1,116 +1,50 @@
 # Documentación Técnica
 
-## Código Fuente
-- Estructura del código.
+## [Código Fuente](Código-Fuente)
 
-```bash
-.
-├── LICENSE
-├── next.config.js
-├── next.d.ts
-├── next-env.d.ts
-├── package.json
-├── package-lock.json
-├── pages
-│   ├── 404.tsx
-│   ├── applications
-│   │   └── messenger
-│   ├── _app.tsx
-│   ├── components
-│   │   ├── accordions
-│   │   ├── avatars
-│   │   ├── badges
-│   │   ├── blog
-│   │   ├── buttons
-│   │   ├── cards
-│   │   ├── forms copy
-│   │   ├── hospitalStaffEdition
-│   │   ├── hospitalStaffRegistration
-│   │   ├── modals
-│   │   ├── quickStaffEdition
-│   │   ├── tabs
-│   │   └── tooltips
-│   ├── dashboards
-│   │   └── personnel
-│   ├── _document.tsx
-│   ├── index.tsx
-│   ├── management
-│   │   ├── profile
-│   │   └── transactions
-│   ├── registro
-│   │   └── index.tsx
-│   └── status
-│       ├── 500
-│       ├── coming-soon
-│       └── maintenance
-├── public
-│   ├── favicon.ico
-│   ├── icon-192x192.png
-│   ├── icon-256x256.png
-│   ├── icon-384x384.png
-│   ├── icon-512x512.png
-│   ├── manifest.json
-│   ├── _redirects
-│   ├── robots.txt
-│   └── static
-│       └── images
-├── README.md
-├── src
-│   ├── components
-│   │   ├── Chart
-│   │   ├── Footer
-│   │   ├── HospitalStaffEdition
-│   │   ├── HospitalStaffRegistration
-│   │   ├── Label
-│   │   ├── Link
-│   │   ├── Logo
-│   │   ├── LogoSign
-│   │   ├── PageTitle
-│   │   ├── PageTitleWrapper
-│   │   ├── QuickStaffEdition
-│   │   ├── Scrollbar
-│   │   ├── Text
-│   │   └── ThemeSelector
-│   ├── content
-│   │   ├── Applications
-│   │   ├── Dashboards
-│   │   ├── Management
-│   │   └── Overview
-│   ├── contexts
-│   │   └── SidebarContext.tsx
-│   ├── createEmotionCache.ts
-│   ├── layouts
-│   │   ├── BaseLayout
-│   │   └── SidebarLayout
-│   ├── models
-│   │   └── crypto_order.ts
-│   ├── services
-│   │   ├── apiConfig.ts
-│   │   └── employeeService.ts
-│   └── theme
-│       ├── base.ts
-│       ├── schemes
-│       └── ThemeProvider.tsx
-└── tsconfig.json
-```
+- **Estructura del código:**
+  Detalles sobre la organización y la estructura del código fuente, proporcionando una visión general de la arquitectura del sistema.
 
-- Convenciones de nomenclatura.
-- Comentarios relevantes en el código.
+- **Convenciones de nomenclatura:**
+  Directrices y normas adoptadas para nombrar variables, funciones y otros elementos en el código, asegurando coherencia y legibilidad.
 
-## Base de Datos
-- Diseño del esquema de la base de datos.
-- Scripts de creación y actualización de la base de datos.
+- **Comentarios relevantes en el código:**
+  Resumen de los comentarios estratégicos dentro del código que explican la lógica, la funcionalidad o decisiones específicas de implementación.
 
-## API
-- Documentación de la API.
-- Endpoints y métodos disponibles.
-- Ejemplos de solicitudes y respuestas.
+## [Base de Datos](Base-de-Datos)
 
-## Configuración del Entorno
-- Instrucciones para la configuración del entorno de desarrollo.
-- Dependencias y versiones específicas.
+- **Diseño del esquema de la base de datos:**
+  Descripción detallada del diseño del esquema de la base de datos, incluyendo tablas, relaciones y campos.
 
-## Pruebas
-- Estrategia de pruebas.
-- Resultados de pruebas unitarias e integradas.
-- Informes de cobertura de código.
+- **Scripts de creación y actualización de la base de datos:**
+  Documentación de scripts utilizados para la creación inicial de la base de datos y para futuras actualizaciones del esquema.
+
+## [API](API)
+
+- **Documentación de la API:**
+  Información general sobre la API, incluyendo propósito, alcance y principios de diseño.
+
+- **Endpoints y métodos disponibles:**
+  Lista completa de endpoints disponibles, junto con los métodos HTTP admitidos y sus descripciones.
+
+- **Ejemplos de solicitudes y respuestas:**
+  Muestra de ejemplos concretos de solicitudes y respuestas para ilustrar el uso correcto de la API.
+
+## [Configuración del Entorno](Configuración-del-Entorno)
+
+- **Instrucciones para la configuración del entorno de desarrollo:**
+  Pasos detallados para configurar el entorno de desarrollo, incluyendo instalación de dependencias y configuración de variables de entorno.
+
+- **Dependencias y versiones específicas:**
+  Lista de dependencias críticas junto con las versiones específicas utilizadas para garantizar consistencia en el entorno de desarrollo.
+
+## [Pruebas](Pruebas)
+
+- **Estrategia de pruebas:**
+  Descripción general de la estrategia de pruebas adoptada, incluyendo pruebas unitarias, de integración y funcionales.
+
+- **Resultados de pruebas unitarias e integradas:**
+  Información sobre los resultados obtenidos durante las pruebas, destacando éxitos y posibles áreas de mejora.
+
+- **Informes de cobertura de código:**
+  Detalles sobre la cobertura de código lograda durante las pruebas, identificando áreas específicas que podrían necesitar una mayor atención.
