@@ -3,6 +3,13 @@
 
 ---
 
+## Introducción del Proyecto
+- Descripción.
+- Objetivos.
+- Tecnologías Utilizadas.
+- Beneficios Esperados.
+
+
 ## Descripción del Proyecto
 
 La Aplicación Web para la Gestión de Personal Hospitalario es una solución integral diseñada para optimizar la administración de recursos humanos en entornos hospitalarios. Este sistema proporcionará herramientas esenciales para la gestión eficiente del personal médico, de enfermería y de apoyo, incorporando módulos clave como Registro de Personal, Gestión de Cuadros de Turnos y Sistema de Notificaciones.
