@@ -3,7 +3,7 @@
 
 1. [Documentación General del Proyecto](documentación-general-del-proyecto)
     1. [Introducción del Proyecto](Introducción-Del-Proyecto)
-    2. [Arquitectura del Sistema](documentación-general-del-proyecto#arquitectura-del-sistema)
+    2. [Arquitectura del Sistema](Arquitectura-Del-Sistema)
     3. [Requisitos del Sistema](documentación-general-del-proyecto#requisitos-del-sistema)
     4. [Diseño del Sistema](documentación-general-del-proyecto#diseño-del-sistema)
 2. [Documentación Técnica](documentación-técnica)
