@@ -17,5 +17,3 @@
 
 - **Política de actualizaciones y mantenimiento:**
   Descripción de la política de actualizaciones y mantenimiento para el sistema implementado, incluyendo procedimientos, plazos y responsabilidades.
-
-Este documento establece las bases contractuales y legales del proyecto, asegurando una comprensión clara de los términos y condiciones entre las partes involucradas. Para información más detallada, sigue los enlaces proporcionados en cada sección. ¡Gracias por tu atención y compromiso con nuestro proyecto de gestión de personal hospitalario!
