@@ -20,7 +20,7 @@
     2. [Cronograma de Entregas](cronograma-de-entregas)
 5. [Soporte y Capacitación](soporte-y-capacitación)
     1. [Soporte Técnico](soporte-técnico)
-    2. [Capacitación (si aplica)](capacitación)
+    2. [Capacitación (si aplica)](capacitación-si-aplica)
 6. [Condiciones y Clausulas](condiciones-y-clausulas)
     1. [Términos y Condiciones](términos-y-condiciones)
     2. [Propiedad Intelectual](propiedad-intelectual)
