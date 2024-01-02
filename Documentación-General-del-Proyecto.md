@@ -1,6 +1,6 @@
 # Documentación General del Proyecto
 
-## [Introducción del Proyecto](https://github.com/HGM-submissions/gestion-de-personal-docs/wiki/Introducci%C3%B3n-Del-Proyecto)
+## [Introducción del Proyecto](Introducción-Del-Proyecto)
 
 Bienvenido a la documentación general del proyecto de la **Aplicación Web para la Gestión de Personal Hospitalario**. Aquí encontrarás información detallada sobre los objetivos, tecnologías utilizadas y beneficios esperados de este sistema innovador diseñado para optimizar la gestión de recursos humanos en entornos hospitalarios.
 
