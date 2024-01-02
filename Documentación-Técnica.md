@@ -3,7 +3,7 @@
 ## Código Fuente
 - Estructura del código.
 
-
+```bash
 .
 ├── LICENSE
 ├── next.config.js
