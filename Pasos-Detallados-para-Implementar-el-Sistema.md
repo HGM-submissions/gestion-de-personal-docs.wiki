@@ -27,5 +27,3 @@ Después de la implementación, establece un sistema de monitoreo continuo. Conf
 ### 6. Estrategias de Copia de Seguridad
 
 Implementa estrategias de copia de seguridad periódicas para garantizar la seguridad y la integridad de los datos. Define procedimientos claros para la restauración del sistema en caso de eventos no deseados.
-
-Siguiendo estos pasos detallados, lograrás una implementación exitosa del sistema de Gestión de Personal Hospitalario en un entorno de producción. Si enfrentas algún problema durante el proceso, revisa los comentarios y recursos relevantes en el código, así como la documentación técnica para obtener ayuda adicional. ¡Gracias por tu compromiso con el éxito continuo de nuestro proyecto!
