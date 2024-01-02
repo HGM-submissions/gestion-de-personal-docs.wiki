@@ -2,7 +2,7 @@
 
 ## [Introducción del Proyecto](Introducción-Del-Proyecto)
 
-Bienvenido a la documentación general del proyecto de la **Aplicación Web para la Gestión de Personal Hospitalario**. Aquí encontrarás información detallada sobre los objetivos, tecnologías utilizadas y beneficios esperados de este sistema innovador diseñado para optimizar la gestión de recursos humanos en entornos hospitalarios.
+Bienvenido a la documentación general del proyecto de la **Aplicación Web para la Gestión de Personal Hospitalario**. Aquí encontrarás información detallada sobre los objetivos, tecnologías utilizadas y beneficios esperados de este sistema innovador diseñado para optimizar la gestión de recursos humanos en el entorno del Hospital General de Medellín.
 
 ---
 
@@ -24,4 +24,4 @@ El diseño del sistema abarca aspectos visuales, funcionales y de experiencia de
 
 ---
 
-Este documento es solo el punto de partida. Para obtener información más detallada, sigue los enlaces proporcionados en cada sección. ¡Gracias por ser parte de este emocionante proyecto de gestión de personal hospitalario!
+Este documento es solo el punto de partida. Para obtener información más detallada, sigue los enlaces proporcionados en cada sección. 
