@@ -4,7 +4,7 @@
 ---
 
 ## Introducción del Proyecto
-- [Descripción.](Introducción-del-Proyecto#Descripción-Del-Proyecto)
+- Descripción.(Introducción-del-Proyecto#Descripción-Del-Proyecto)
 - Objetivos.
 - Tecnologías Utilizadas.
 - Beneficios Esperados.
