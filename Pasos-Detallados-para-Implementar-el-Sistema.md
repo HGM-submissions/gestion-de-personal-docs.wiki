@@ -53,5 +53,3 @@ Define procedimientos claros para la restauración del sistema en AWS:
 
 - **Procedimientos de Restauración con AWS Backup:** Utiliza AWS Backup para simplificar la restauración del sistema en caso de eventos no deseados.
 - **Verificación de Integridad con AWS Storage Gateway:** Utiliza AWS Storage Gateway para verificar la integridad de las copias de seguridad antes de la restauración.
-
-Estos pasos detallados garantizan una implementación robusta y segura de la aplicación web de Gestión de Personal Hospitalario en el entorno de AWS. ¡Gracias por seguir las mejores prácticas de implementación y administración en la nube!
