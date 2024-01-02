@@ -16,4 +16,4 @@
 - **Programa de capacitación para el personal del cliente:**
   Descripción detallada del programa de capacitación diseñado para el personal del cliente, cubriendo aspectos clave del uso y mantenimiento del sistema.
 
-Este documento proporciona recursos esenciales para garantizar que el personal esté debidamente respaldado y capacitado en el uso efectivo de la aplicación de gestión de personal hospitalario. Para obtener información más detallada, sigue los enlaces proporcionados en cada sección. ¡Agradecemos tu compromiso con el éxito continuo de nuestro proyecto!
+Este documento proporciona recursos esenciales para garantizar que el personal esté debidamente respaldado y capacitado en el uso efectivo de la aplicación de gestión de personal hospitalario.
