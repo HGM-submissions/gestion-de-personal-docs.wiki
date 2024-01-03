@@ -37,3 +37,41 @@ gantt
     Mejoras basadas en feedback :a15, after a14, 50d
     Aprendizaje y adaptación de nuevas tecnologías : ongoing, after a15, 30
 ```
+---
+
+```mermaid
+graph TD
+
+subgraph "Proceso Iterativo de Desarrollo"
+    A[Inicio]
+    B[Recolección de Requisitos]
+    C[Diseño UI/UX con TailwindCSS y ReactJS]
+    D[Diseño de Backend con FastAPI]
+    E[Configuración de la Base de Datos con PostgreSQL]
+    F[Desarrollo Frontend con ReactJS]
+    G[Desarrollo Backend con FastAPI]
+    H[Integración Frontend-Backend]
+    I[Pruebas]
+    J[Despliegue en AWS]
+    K[Recolección de Feedback]
+    L[Iteración y Mejoras]
+    M[Fin]
+end
+
+A --> B
+B --> C
+B --> D
+D --> E
+E --> G
+C --> F
+G --> H
+F --> H
+H --> I
+I --> J
+J --> K
+K --> L
+L --> M
+
+style A fill:#f9d,stroke:#333,stroke-width:4px
+style M fill:#f9d,stroke:#333,stroke-width:4px
+```
