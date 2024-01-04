@@ -37,3 +37,7 @@ gantt
     Mejoras basadas en feedback :a15, after a14, 50d
     Aprendizaje y adaptación de nuevas tecnologías : ongoing, after a15, 30
 ```
+---
+---
+
+[[/plantuml_output_dir/test_plantuml.png|width=300px|alt=alt text]]
