@@ -1,4 +1,5 @@
 ---
+[[Home]]
 
 **Contribuir:** Si deseas contribuir a este proyecto, por favor revisa las [Directrices de Contribución](directrices-de-contribución).
 
