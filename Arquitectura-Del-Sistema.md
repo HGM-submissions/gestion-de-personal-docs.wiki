@@ -1,5 +1,5 @@
 ## Arquitectura del Sistema
-- [[Diagrama de arquitectura]].
-- [[Descripción de componentes clave]].
-- [[Dependencias y relaciones entre módulos]].
+- [[Diagrama de Arquitectura]].
+- [[Descripción de Componentes Clave]].
+- [[Dependencias y Relaciones entre Módulos]].
 
