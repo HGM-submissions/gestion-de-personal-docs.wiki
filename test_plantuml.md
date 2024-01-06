@@ -1,1 +1,1 @@
-[Example Image](plantuml/test_plantuml.svg)
+![Example Image](plantuml/test_plantuml.svg)
