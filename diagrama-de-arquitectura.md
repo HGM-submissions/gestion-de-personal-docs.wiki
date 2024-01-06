@@ -40,4 +40,4 @@ gantt
 ---
 ---
 
-[[/plantuml_output_dir/test_plantuml.png|width=300px|alt=alt text]]
+![Uml test](https://github.com/HGM-submissions/gestion-de-personal-docs/blob/uml/plantuml/test_plantuml.svg)
