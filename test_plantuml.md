@@ -1,1 +1,1 @@
-![Example Image](plantuml/test_plantuml.svg)
+![Example Image](https://github.com/HGM-submissions/gestion-de-personal-docs/blob/main/plantuml/test_plantuml.svg)
