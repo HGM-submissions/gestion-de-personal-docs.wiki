@@ -40,5 +40,5 @@ gantt
 ---
 ---
 
-![Uml test](gestion-de-personal-docs/blob/uml/plantuml/test_plantuml.svg)
+![Uml test](/HGM-submissions/gestion-de-personal-docs/blob/uml/plantuml/test_plantuml.svg)
 ![Uml test2](gestion-de-personal-docs/blob/uml/plantuml/test2.svg)
