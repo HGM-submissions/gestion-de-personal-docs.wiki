@@ -1,4 +1,5 @@
 ```mermaid
+
 graph TD
 
 // Definición de nodos
@@ -14,4 +15,5 @@ D -->|Fin| H
 // Conexiones adicionales
 F -->|Conexión 1| H
 G -->|Conexión 2| H
+
 ```
