@@ -1,6 +1,6 @@
 
 ## Diseño del Sistema
-- Diagrama del dominio. (Domain Driven Design)
+- [[Diagrama del dominio]]. (Domain Driven Design)
 - Diagramas de flujo.
 - Diagramas de clases.
 - [Diagramas de secuencia.](Diagrama-de-Secuencia)
