@@ -15,6 +15,8 @@ classDiagram
     -entidad: Entidad
     -valorObjeto: ValorObjeto
   }
-```
+
   Entidad --|> Agregado : Contiene
   Agregado --|> ValorObjeto : Contiene
+
+```
