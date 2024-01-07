@@ -5,6 +5,7 @@
     2. [[Arquitectura del Sistema]]
     3. [[Requisitos del Sistema]]
     4. [[Diseño del Sistema]]
+    5. [[Diagramas UML]]
 2. [[Documentación Técnica]]
     1. [[Código Fuente]]
     2. [[Base de Datos]]
