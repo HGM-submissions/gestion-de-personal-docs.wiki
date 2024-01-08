@@ -1,13 +1,12 @@
-```mermaid
 graph LR
 
     subgraph Frontend
-        A[ReactJS] --> B[TailwindCSS]
+        A[<span style="color: #333333;">ReactJS</span>] --> B[<span style="color: #333333;">TailwindCSS</span>]
     end
 
     subgraph Backend
-        C[FastAPI] --> D[PostgreSQL]
-        C --> E[AWS Servicios]
+        C[<span style="color: #FFFFFF;">FastAPI</span>] --> D[<span style="color: #FFFFFF;">PostgreSQL</span>]
+        C --> E[<span style="color: #FFFFFF;">AWS Servicios</span>]
     end
 
     F[GitHub] --> A
@@ -27,6 +26,3 @@ graph LR
     class D db;
     class E aws;
     class F,G other;
-
-
-```
