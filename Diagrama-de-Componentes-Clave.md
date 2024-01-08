@@ -18,7 +18,7 @@ graph LR
 
     classDef aws fill:#FF9900,stroke:#FF9900,stroke-width:2px;
     classDef db fill:#336791,stroke:#336791,stroke-width:2px;
-    classDef frontend fill:#61DBFB,stroke:#005D7F,stroke-width:2px;
+    classDef frontend fill:#1A365D,stroke:#005D7F,stroke-width:2px; /* Updated color to a darker blue */
     classDef backend fill:#009485,stroke:#004E36,stroke-width:2px;
     classDef other fill:#FF5722,stroke:#FF5722,stroke-width:2px;
 
@@ -27,5 +27,6 @@ graph LR
     class D db;
     class E aws;
     class F,G other;
+
 
 ```
