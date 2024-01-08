@@ -1,14 +1,13 @@
 ```mermaid
-
 graph LR
 
     subgraph Frontend
-        A[<span style="color: #333333;">ReactJS</span>] --> B[<span style="color: #333333;">TailwindCSS</span>]
+        A[ReactJS] --> B[TailwindCSS]
     end
 
     subgraph Backend
-        C[<span style="color: #FFFFFF;">FastAPI</span>] --> D[<span style="color: #FFFFFF;">PostgreSQL</span>]
-        C --> E[<span style="color: #FFFFFF;">AWS Servicios</span>]
+        C[FastAPI] --> D[PostgreSQL]
+        C --> E[AWS Servicios]
     end
 
     F[GitHub] --> A
@@ -28,4 +27,5 @@ graph LR
     class D db;
     class E aws;
     class F,G other;
+
 ```
