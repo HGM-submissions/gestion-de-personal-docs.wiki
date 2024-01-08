@@ -3,7 +3,6 @@
 - [[Diagrama de Componentes Clave]].
 - [[Dependencias y Relaciones entre Módulos]].
 
-Crear una lista de chequeo para diagramas en un sistema web de registro de personal puede ser una tarea específica, pero aquí tienes una lista general que podrías adaptar según tus necesidades y requisitos particulares. Los diagramas son herramientas visuales esenciales para el diseño y la comprensión de sistemas, y asegurarte de que estén bien elaborados es fundamental. Aquí tienes una lista de chequeo para diversos tipos de diagramas que podrías necesitar:
 
 ### Diagrama de Casos de Uso:
 - [ ] Identificación de actores principales (Usuarios, Administradores, etc.).
