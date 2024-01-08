@@ -18,7 +18,7 @@ graph LR
 
     classDef aws fill:#FF9900,stroke:#FF9900,stroke-width:1px;
     classDef db fill:#336791,stroke:#336791,stroke-width:1px;
-    classDef frontend fill:#61DBFB,stroke:#FA8061,stroke-width:1px;
+    classDef frontend fill:#61DBFB,stroke:#333333,stroke-width:1px;
     classDef backend fill:#009485,stroke:#092E20,stroke-width:1px;
     classDef other fill:#FF5722,stroke:#FF5722,stroke-width:1px;
 
