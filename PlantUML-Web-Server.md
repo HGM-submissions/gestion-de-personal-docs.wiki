@@ -19,6 +19,8 @@ Una vez que tienes tu diagrama UML, puedes integrarlo fácilmente en un document
 ### Incluir Imagen del Diagrama
 
 - **URL de la Imagen**: Utiliza la URL del diagrama generado para insertarlo como una imagen en tu Markdown.  
+![image](https://github.com/HGM-submissions/gestion-de-personal-docs/assets/33851978/7e8e6b4e-9f2a-45d9-9280-9eb2fb25203d)
+
   Ejemplo:  
   `![Diagrama UML](https://www.plantuml.com/plantuml/png/...codigo_del_diagrama...)`
 
