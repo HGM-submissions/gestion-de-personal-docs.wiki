@@ -70,7 +70,7 @@ jobs:
 
 ## Demo
 
-see [examples](./example/sample.md) here.
+see [examples](https://github.com/grassedge/generate-plantuml-action/blob/master/example/sample.md) here.
 
 ## License
 
