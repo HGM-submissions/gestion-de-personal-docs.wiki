@@ -27,6 +27,9 @@ Una vez que tienes tu diagrama UML, puedes integrarlo fácilmente en un document
 ### Vincular al Código Fuente del Diagrama
 
 - **URL del PlantUML Web Server con Código**: Proporciona un enlace directo al PlantUML Web Server, donde otros pueden ver tanto el diagrama como el código fuente.  
+![image](https://github.com/HGM-submissions/gestion-de-personal-docs/assets/33851978/69cc1303-568e-4771-9aff-f2d813dd88e0)
+![image](https://github.com/HGM-submissions/gestion-de-personal-docs/assets/33851978/298ee221-2390-447a-93a3-ead8ed35d208)
+
   Ejemplo:  
   `[Ver Diagrama y Código](https://www.plantuml.com/plantuml/uml/...codigo_del_diagrama...)`
 
