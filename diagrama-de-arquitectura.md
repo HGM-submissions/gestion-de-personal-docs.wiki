@@ -1,1 +1,1 @@
-![Digrama de Despliegue](https://www.plantuml.com/plantuml/png/LS_12eCm30RWUvuYUm0FgVVXUuW7mSW2jYbTF8sz-sBfH2_jzyFF3ndUDXVRumOFUt5aZBDnaRdJtJP93ADCa7HXhCy74BCMauIPBWuNzys-u3_TKhYbexdAnhWIV67K2K2mwvx7TaFueuTCLTxDuPHIfRh2gRvffGelmS1fyIj_)
+![Digrama de Despliegue](https://cdn-0.plantuml.com/plantuml/png/LSyn3iCW30NGtQTm3y00x5Nk4ML0YccH4cmHHnsgthsK9b6omFlm1xjRD1HTvmbk-gIPCBmMmoNa1q6V1iWy4hRZ3OZ2HLD6iIUxa_rcNhNUzfBS9VsQCKs4qS87UXu04XfpHx4xt0uFOfjgLzmX_ZzobJlaDyNssOReA8zrmIy0)
