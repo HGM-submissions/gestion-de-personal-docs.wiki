@@ -1,5 +1,1 @@
-![Uml test4](/HGM-submissions/gestion-de-personal-docs/blob/uml/plantuml/generate-plantuml-yaml.svg)
-![Uml test4](/HGM-submissions/gestion-de-personal-docs/blob/uml/plantuml/test4.svg)
-![Uml test](/HGM-submissions/gestion-de-personal-docs/blob/uml/plantuml/test_plantuml.svg)
-![Uml test2](/HGM-submissions/gestion-de-personal-docs/blob/uml/plantuml/test2.svg)
-![Uml test2](/HGM-submissions/gestion-de-personal-docs/blob/uml/plantuml/test3.svg)
+(https://www.plantuml.com/plantuml/png/LS_12eCm30RWUvuYUm0FgVVXUuW7mSW2jYbTF8sz-sBfH2_jzyFF3ndUDXVRumOFUt5aZBDnaRdJtJP93ADCa7HXhCy74BCMauIPBWuNzys-u3_TKhYbexdAnhWIV67K2K2mwvx7TaFueuTCLTxDuPHIfRh2gRvffGelmS1fyIj_)
