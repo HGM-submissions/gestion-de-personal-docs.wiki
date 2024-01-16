@@ -1,5 +1,13 @@
 Las Historias de Usuario, definen la base para el Product Backlog y por tanto los requisitos del sistema. El Product Backlog es una lista ordenada de todo lo que se necesita en el producto y es la única fuente de requisitos para cualquier cambio que se realice en el producto. 
 
+### En esta página:
+
+* [Visión del Producto](#Visión-del-Producto)
+* [Stakeholders](#Stakeholders)
+* [Historias de Usuario](#Historias-de-Usuario)
+
+***
+
 # **_Visión del Producto_**
 
 *"Desarrollar un sistema integral y escalable de gestión de personal para hospitales, que permita una eficiente administración y verificación del personal médico y no médico. Este sistema deberá ser intuitivo y seguro, facilitando el registro y seguimiento de información relevante como certificaciones, títulos y asignaciones de turnos. Buscamos mejorar la operatividad del hospital, asegurando que el personal cuente con las credenciales necesarias y esté asignado eficientemente, cumpliendo con las regulaciones y políticas internas, y garantizando una atención médica de calidad para los pacientes."*
