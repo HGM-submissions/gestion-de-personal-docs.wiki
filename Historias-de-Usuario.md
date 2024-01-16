@@ -37,7 +37,7 @@ A continuación se presenta el backlog del producto por medio de las historias d
 20. Como personal de RH, quiero tener un histórico de los cambios de roles o posiciones de un empleado dentro del hospital.
 
 
-**Verificación de Requisitos**:
+### Verificación de Requisitos
 
 1. Como personal de RH, quiero verificar la vigencia de las certificaciones y licencias para asegurarme de que todos los empleados cumplan con las normas.
 2. Como administrador, quiero recibir alertas sobre certificaciones próximas a caducar para tomar medidas a tiempo.
