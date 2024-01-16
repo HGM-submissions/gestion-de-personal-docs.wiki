@@ -7,10 +7,10 @@ Las Historias de Usuario, definen la base para el Product Backlog y por tanto lo
 * [[Historias de Usuario]]
 * [[Estimación de Historias de Usuario]]
 * [[Priorización del Backlog]]
-* [Refinado y Desgloce de Historias más Grandes]]
-***
+* [[Refinado y Desgloce de Historias más Grandes]]
 
-# **_Refinado y Desgloce de Historias más Grandes_**
+
+
 
 
 
