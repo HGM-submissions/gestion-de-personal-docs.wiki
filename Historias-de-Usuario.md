@@ -2,7 +2,17 @@
 # **_Historias de Usuario_**
 A continuación se presenta el backlog del producto por medio de las historias de usuario. Se presentan desglosadas en subtareas cuando las historias son muy grandes, priorizadas, y divididas por módulos. 
 
-**Módulo de Registro de Personal**:
+## Módulos:
+* [Registro de Personal](#Registro-de-Personal)
+* [Verificación de Requisitos](#Verificación-de-Requisitos)
+* [Cuadros de Turnos](#Cuadros-de-Turnos)
+* [Reportes](#Reportes)
+* [Roles y Permisos](#Roles-y-Permisos)
+
+
+***
+
+**Registro de Personal**:
     
 
 1. Como personal de RH, quiero registrar la información básica de un empleado para mantener la base de datos actualizada.
@@ -27,7 +37,7 @@ A continuación se presenta el backlog del producto por medio de las historias d
 20. Como personal de RH, quiero tener un histórico de los cambios de roles o posiciones de un empleado dentro del hospital.
 
 
-**Módulo de Verificación de Información**:
+**Verificación de Requisitos**:
 
 1. Como personal de RH, quiero verificar la vigencia de las certificaciones y licencias para asegurarme de que todos los empleados cumplan con las normas.
 2. Como administrador, quiero recibir alertas sobre certificaciones próximas a caducar para tomar medidas a tiempo.
@@ -51,7 +61,7 @@ A continuación se presenta el backlog del producto por medio de las historias d
 20. Como personal de RH, quiero tener la opción de establecer recordatorios personalizados para ciertos empleados o certificaciones que requieran atención especial.
 
 
-**Módulo de Cuadros de Turnos**:    
+**Cuadros de Turnos**:    
 
 1. Como administrador, quiero crear turnos asignando fecha, hora de inicio y fin, y empleado para gestionar eficientemente el personal.
 2. Como empleado, quiero visualizar mis turnos en un formato de calendario para planificar mi semana.
@@ -75,7 +85,7 @@ A continuación se presenta el backlog del producto por medio de las historias d
 20. Como empleado, quiero recibir recordatorios o alertas sobre mi próximo turno para prepararme adecuadamente.
 
 
-**Módulo de Reportes**:
+**Reportes**:
     
 
 1. Como administrador, quiero generar un reporte mensual de las horas trabajadas por cada empleado para tener un seguimiento detallado.
@@ -100,7 +110,7 @@ A continuación se presenta el backlog del producto por medio de las historias d
 20. Como administrador, quiero tener acceso a un dashboard en tiempo real con métricas clave sobre el personal, turnos y desempeño.
 
 
-**Módulo de Roles y Permisos**:    
+**Roles y Permisos**:    
 
 1. Como administrador, quiero definir roles específicos (como enfermero, doctor, administrativo) y asignarles permisos específicos para mantener la estructura organizativa.
 2. Como personal de RH, quiero asignar roles a empleados al momento de su registro o cuando cambian de posición.
