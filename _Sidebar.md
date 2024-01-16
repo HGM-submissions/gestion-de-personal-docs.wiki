@@ -3,7 +3,7 @@
 1. [[Documentación General del Proyecto]]
     1. [[Introducción del Proyecto]]
     2. [[Arquitectura del Sistema]]
-    3. [Requisitos del Sistema \(Historias de Usuario)](Requisitos del Sistema)
+    3. [Requisitos del Sistema (Historias de Usuario)](Requisitos-del-Sistema)
     4. [[Diseño del Sistema]]
     5. [[Generación Diagramas UML (PlantUML)]]
 2. [[Documentación Técnica]]
