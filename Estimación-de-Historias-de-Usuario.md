@@ -3,6 +3,16 @@
 
 Las estimaciones en Scrum a menudo se hacen utilizando puntos de historia (story points) en lugar de tiempo específico. Esto porque los puntos de historia se centran en la complejidad relativa y el esfuerzo requerido, más que en una medida exacta del tiempo. Para esta estimación, usaremos la secuencia de Fibonacci, que es una forma común de hacer estimaciones en Scrum: 1, 2, 3, 5, 8, 13, 21, etc. Cuanto mayor sea el número, más compleja o más tiempo se espera que tome la historia.
 
+## Módulos:
+* [Registro de Personal](#Registro-de-Personal)
+* [Verificación de Requisitos](#Verificación-de-Requisitos)
+* [Cuadros de Turnos](#Cuadros-de-Turnos)
+* [Reportes](#Reportes)
+* [Roles y Permisos](#Roles-y-Permisos)
+
+
+***
+
 ### Registro de Personal:
 
 1. Registrar información básica: **3** - La funcionalidad básica pero esencial.
@@ -77,7 +87,7 @@ Las estimaciones en Scrum a menudo se hacen utilizando puntos de historia (story
 
 
 
-**Estimación de Historias de Usuario para el Módulo de Reportes:**
+### Reportes:
 
 1. Reporte mensual de horas trabajadas: **8** - Extracción y presentación de datos detallados.
 2. Reporte de certificaciones próximas a caducar: **5** - Filtrado y notificación.
