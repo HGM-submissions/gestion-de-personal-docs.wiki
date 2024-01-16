@@ -11,7 +11,7 @@ La priorización del backlog es vital para asegurar que las características má
 6. **Impacto en el Negocio**: Considerar cómo cada historia afecta los objetivos generales del negocio y su rentabilidad.
 
 
-### Registro de Personal:
+## Registro de Personal:
 
 **Alta Prioridad (Deben hacerse lo antes posible):**
 
@@ -49,3 +49,37 @@ Estas historias añaden funciones importantes que mejoran la eficiencia y la ges
 20. Como personal de RH, quiero recibir alertas o notificaciones sobre registros incompletos o información pendiente de algún empleado.
 
 Aunque estas historias son útiles, no son esenciales para el funcionamiento inicial del módulo y podrían esperar a futuras iteraciones. 
+
+
+## Verificación de Requisitos
+
+**Alta Prioridad (Deben hacerse lo antes posible):**
+1. Como administrador, quiero que el sistema verifique automáticamente la validez de los datos ingresados para garantizar la precisión de la información.
+2. Como personal de RH, quiero recibir alertas sobre datos que no coinciden o requieren verificación adicional.
+3. Como empleado, quiero que se me notifique si alguna de mi información proporcionada requiere corrección o verificación adicional.
+4. Como administrador, quiero que la verificación sea adaptativa y pueda ajustarse según las regulaciones o normas cambiantes.
+5. Como personal de RH, quiero poder solicitar verificaciones manualmente para casos específicos o cuando se tenga duda.
+
+
+**Media Prioridad (Importantes pero no urgentes):**
+
+6. Como administrador, quiero poder establecer niveles de rigor en la verificación según el tipo de información o el departamento involucrado.
+7. Como empleado, quiero poder proporcionar evidencia o documentos que respalden la corrección de datos en caso de discrepancias.
+8. Como personal de RH, quiero tener una sección dedicada donde pueda ver todos los elementos pendientes de verificación.
+9. Como administrador, quiero poder integrar el módulo de verificación con bases de datos externas o registros oficiales para automatizar el proceso.
+10. Como empleado, quiero tener claridad sobre el proceso de verificación y cuánto tiempo podría tomar.
+
+
+**Baja Prioridad (Pueden esperar, pero serían útiles):**
+
+11. Como administrador, quiero recibir informes periódicos sobre la precisión de la data y las verificaciones realizadas.
+12. Como personal de RH, quiero poder agregar notas o comentarios específicos a las alertas de verificación.
+13. Como empleado, quiero poder ver un histórico de todas las verificaciones y correcciones realizadas en mi perfil.
+14. Como administrador, quiero poder personalizar las notificaciones o alertas según la gravedad de la discrepancia.
+15. Como personal de RH, quiero tener tutoriales o guías integradas para entender mejor el proceso de verificación.
+16. Como empleado, quiero poder contactar directamente a un responsable en caso de tener dudas sobre la verificación.
+17. Como administrador, quiero que el sistema pueda aprender y adaptarse a patrones comunes o errores frecuentes para mejorar con el tiempo.
+18. Como personal de RH, quiero tener una función de retroalimentación para mejorar continuamente el proceso.
+19. Como empleado, quiero recibir consejos o recomendaciones para evitar errores comunes al ingresar información.
+20. Como administrador, quiero poder realizar auditorías o revisiones periódicas del módulo para garantizar su correcto funcionamiento.
+
