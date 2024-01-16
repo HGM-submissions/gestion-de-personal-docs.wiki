@@ -3,7 +3,7 @@ Las Historias de Usuario, definen la base para el Product Backlog y por tanto lo
 ### En esta página:
 
 * [[Visión del Producto]]
-* [Stakeholders](#Stakeholders)
+* [[Stakeholders]]
 * [Historias de Usuario](#Historias-de-Usuario)
 * [Estimación de Historias de Usuario](#Estimación-de-Historias-de-Usuario)
 * [Priorización del Backlog](#Priorización-del-Backlog)
