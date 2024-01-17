@@ -1,6 +1,6 @@
 
 # **_Historias de Usuario_**
-A continuación se presenta el backlog del producto por medio de las historias de usuario. Se presentan desglosadas en subtareas cuando las historias son muy grandes, priorizadas, y divididas por módulos. 
+A continuación se presenta el backlog del producto por medio de las historias de usuario.
 
 ## Módulos:
 * [Registro de Personal](#Registro-de-Personal)
