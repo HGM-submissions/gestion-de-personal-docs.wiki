@@ -189,3 +189,10 @@ Vamos a identificar y desglosar las historias de usuario del módulo de Roles y 
 
 8. **Incorporar Feedback**:
    Después de cada Sprint y demostración al cliente, es probable que surjan nuevos requerimientos o cambios en los existentes. Estos deben ser incorporados en el Product Backlog, priorizados y estimados nuevamente.
+
+
+***
+
+<¬ _**Volver a [[Requisitos del Sistema]]**_
+
+***
