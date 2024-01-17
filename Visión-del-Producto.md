@@ -5,6 +5,6 @@
 
 ***
 
-<¬ _**Volver a [[Modelos C4]]**_
+<¬ _**Volver a [[Requisitos del Sistema]]**_
 
 ***
