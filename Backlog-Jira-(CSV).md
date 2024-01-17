@@ -1,4 +1,4 @@
-Con este archivo CSV se puede agregar la lista de Historias de Usuario al Backlog.
+Con este archivo CSV se puede agregar la lista de Historias de Usuario al Backlog en un projecto de Jira Software.
 
 ***
 
