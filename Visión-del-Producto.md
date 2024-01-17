@@ -4,7 +4,7 @@
 
 
 ***
-[Volver atrás](#) ←
- _**Volver a [[Requisitos del Sistema]]**_
+
+<¬ _**Volver a [[Requisitos del Sistema]]**_
 
 ***
