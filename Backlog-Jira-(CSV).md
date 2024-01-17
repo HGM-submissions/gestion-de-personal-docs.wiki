@@ -7,8 +7,11 @@ Con este archivo CSV se puede agregar la lista de Historias de Usuario al Backlo
 
 ***
 
-`﻿``csv
-Título,Descripción,Módulo,Tipo de ítem,Prioridad,Estimaciones,Estado inicial,Notas adicionales
+`﻿csv`
+
+***
+
+`Título,Descripción,Módulo,Tipo de ítem,Prioridad,Estimaciones,Estado inicial,Notas adicionales
 Registrar nuevos empleados,"Como administrador, quiero registrar nuevos empleados con toda su información relevante.",Registro de Personal,Historia,Alta,3,To Do,
 Buscar y visualizar información de empleados,"Como personal de RH, quiero buscar y visualizar la información de cualquier empleado.",Registro de Personal,Historia,Alta,3,To Do,
 Actualizar información personal de empleados,"Como empleado, quiero poder actualizar mi información personal.",Registro de Personal,Historia,Alta,2,To Do,
@@ -108,4 +111,4 @@ Descripción detallada de roles y responsabilidades,"Como empleado, quiero ver u
 Herramienta de búsqueda para roles o permisos,"Como administrador, quiero una herramienta de búsqueda para encontrar roles o permisos rápidamente.",Roles y Permisos,Historia,Baja,2,To Do,
 Copiar permisos de un rol a otro,"Como personal de RH, quiero poder copiar permisos de un rol a otro para crear roles similares.",Roles y Permisos,Historia,Baja,3,To Do,
 Registro de auditoría de acceso a áreas restringidas,"Como administrador, quiero un registro de auditoría de quién ha accedido a áreas restringidas.",Roles y Permisos,Historia,Baja,3,To Do,
-Solicitar cambios en mi rol,"Como empleado, quiero poder solicitar cambios en mi rol si no refleja mis responsabilidades actuales.",Roles y Permisos,Historia,Baja,2,To Do,```
+Solicitar cambios en mi rol,"Como empleado, quiero poder solicitar cambios en mi rol si no refleja mis responsabilidades actuales.",Roles y Permisos,Historia,Baja,2,To Do,`
