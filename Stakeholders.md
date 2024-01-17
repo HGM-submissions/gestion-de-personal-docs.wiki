@@ -17,3 +17,7 @@
 
 8. **Proveedores Externos**: Estos pueden incluir a proveedores de software relacionado, integraciones con sistemas externos, y terceros que ofrecen capacitaciones o certificaciones que deben ser registradas en el sistema.
 
+
+
+***
+Volver a [[Requisitos del Sistema]]
