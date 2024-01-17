@@ -9,8 +9,9 @@ Descargar Archivo: [Backlog_Hospital_General_Medellin.csv](https://github.com/HG
 <¬ _**Volver a [[Requisitos del Sistema]]**_
 
 ***
+Texto plano del archivo: 
 
-`﻿.csv`
+`﻿Backlog_Hospital_General_Medellin.csv`
 
 ***
 
