@@ -133,3 +133,9 @@ A continuación se presenta el backlog del producto por medio de las historias d
 19. Como administrador, quiero un registro de auditoría de quién ha accedido a áreas restringidas o ha intentado acceder sin permisos.
 20. Como empleado, quiero poder solicitar cambios en mi rol si considero que no refleja adecuadamente mis responsabilidades actuales.
 
+
+***
+
+<¬ _**Volver a [[Requisitos del Sistema]]**_
+
+***
