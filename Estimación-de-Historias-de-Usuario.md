@@ -133,3 +133,9 @@ Las estimaciones en Scrum a menudo se hacen utilizando puntos de historia (story
 19. Registro de auditoría de accesos: **7** - Auditoría de seguridad y reportes.
 20. Solicitar cambios en roles: **5** - Sistema de solicitudes y gestión de cambios.
 
+
+***
+
+<¬ _**Volver a [[Requisitos del Sistema]]**_
+
+***
