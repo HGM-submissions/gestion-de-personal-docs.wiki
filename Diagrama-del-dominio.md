@@ -4,42 +4,87 @@
 
 classDiagram
     class Empleado {
-      +String id
-      +String nombre
-      +String email
-      +Date fechaContratacion
-      +Departamento departamento
-      +Rol rol
+      +int id
+      +string nombre
+      +string apellido
+      +string email
+      +string telefono
+      +date fechaNacimiento
+      +date fechaContratacion
+      +string direccion
+      +Documento[] documentos
+      +Certificacion[] certificaciones
       +Turno[] turnos
-      +ActualizarInformacion()
-      +AsignarTurno()
+      +Rol rol
+      +Departamento departamento
+      +actualizarDatos()
+      +subirDocumento()
+      +solicitarCambioTurno()
     }
+
     class Departamento {
-      +String id
-      +String nombre
+      +int id
+      +string nombre
       +Empleado[] empleados
     }
+
     class Turno {
-      +String id
-      +DateTime inicio
-      +DateTime fin
-      +Empleado empleado
+      +int id
+      +date fecha
+      +time horaInicio
+      +time horaFin
+      +Empleado asignado
     }
+
     class Rol {
-      +String id
-      +String nombre
+      +int id
+      +string nombre
       +Permiso[] permisos
+      +asignarPermiso()
+      +modificarPermiso()
     }
+
+    class Permiso {
+      +int id
+      +string nombre
+      +string descripcion
+    }
+
+    class Certificacion {
+      +int id
+      +string descripcion
+      +date fechaObtencion
+      +date fechaCaducidad
+    }
+
+    class Documento {
+      +int id
+      +string tipo
+      +string nombre
+      +byte[] contenido
+    }
+
     class RegistroAuditoria {
-      +String id
-      +DateTime fechaCambio
-      +String detalleCambio
+      +int id
+      +date fechaCambio
+      +string detalleCambio
       +Empleado empleado
     }
+
+    class Especialidad {
+      +int id
+      +string nombre
+    }
+
     Empleado "1" -- "*" Departamento : contiene
     Empleado "1" -- "*" Turno : asignado
     Empleado "1" -- "*" Rol : tiene
+    Empleado "1" -- "*" Certificacion : posee
+    Empleado "1" -- "*" Documento : adjunta
     Empleado "1" -- "*" RegistroAuditoria : audita
+    Rol "1" -- "*" Permiso : otorga
+    Departamento "1" -- "*" Especialidad : agrupa
+
 
 
 ```
