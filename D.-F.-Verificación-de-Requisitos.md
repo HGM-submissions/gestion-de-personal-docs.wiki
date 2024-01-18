@@ -1,33 +1,24 @@
 ```mermaid
 graph LR
+    A(Inicio) -->|Datos ingresados por el empleado| B(Verificación Automática)
+    B --> C{¿Datos Válidos?}
+    C -->|Sí| D[Fin: Datos Aceptados]
+    C -->|No| E{¿Requiere Verificación Manual?}
+    E -->|Sí| F(Solicitar Documentación Adicional al Empleado)
+    E -->|No| G(Notificar al Empleado para Corrección)
+    F --> H(Revisión Manual por Personal de RH)
+    G --> I(Empleado Corrige Datos)
+    H --> J{¿Datos Ahora Válidos?}
+    J -->|Sí| D
+    J -->|No| F
+    I --> B
+    B -.-> K{¿Datos Completos?}
+    K -.->|No| L(Alerta: Datos Incompletos)
+    K -.->|Sí| M(Actualizar Estado de Verificación)
+    M -.-> D
 
-    subgraph Frontend
-        A[ReactJS] --> B[TailwindCSS]
-    end
-
-    subgraph Backend
-        C[FastAPI] --> D[PostgreSQL]
-        C --> E[AWS Servicios]
-    end
-
-    F[GitHub] --> A
-    F --> C
-    G[Usuario] --> A
-    A --> C
-    C --> G
-
-    classDef aws fill:#FF9900,stroke:#FF9900,stroke-width:2px;
-    classDef db fill:#336791,stroke:#336791,stroke-width:2px;
-    classDef frontend fill:#1A365D,stroke:#005D7F,stroke-width:2px; 
-    classDef backend fill:#009485,stroke:#004E36,stroke-width:2px;
-    classDef other fill:#FF5722,stroke:#FF5722,stroke-width:2px;
-
-    class A,B frontend;
-    class C backend;
-    class D db;
-    class E aws;
-    class F,G other;
-
+style A fill:#f9a,stroke:#333,stroke-width:2px
+style D fill:#9f6,stroke:#333,stroke-width:4px
 
 ```
 
