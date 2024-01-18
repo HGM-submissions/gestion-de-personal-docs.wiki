@@ -30,3 +30,9 @@ graph LR
 
 
 ```
+
+***
+
+<¬ _**Volver a [[Arquitectura del Sistema]]**_
+
+***
