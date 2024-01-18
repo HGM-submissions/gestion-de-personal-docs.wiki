@@ -24,11 +24,11 @@ graph LR
 
 ```
 
-* [[Registro de Personal]]
-* [[Verificación de Requisitos]]
-* [[Cuadro de Turnos]]
-* [[Reportes]]
-* [[Roles y Permisos]]
+* [[D. F. Registro de Personal]]
+* [[D. F. Verificación de Requisitos]]
+* [[D. F. Cuadro de Turnos]]
+* [[D. F. Reportes]]
+* [[D. F. Roles y Permisos]]
 
 ***
 
