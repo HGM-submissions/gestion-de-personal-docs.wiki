@@ -6,7 +6,7 @@
 
 ***
 Con el link al archivo .puml
-https://github.com/HGM-submissions/gestion-de-personal-docs/blob/uml/plantuml/C4_1_Context.plantuml
+https://github.com/HGM-submissions/gestion-de-personal-docs/blob/uml/plantuml/C4_1_Context.puml
 
 ***
 
