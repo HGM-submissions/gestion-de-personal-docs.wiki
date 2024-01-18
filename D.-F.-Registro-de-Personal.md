@@ -11,9 +11,6 @@ graph TD
     H --> I(Agregar a Cuadros de Turnos)
     I --> J(Registro Completado)
     J --> K[Fin]
-
-
-
 ```
 
 ***
