@@ -12,8 +12,7 @@ graph TD
     I --> J(Registro Completado)
     J --> K[Fin]
 
-style A fill:#f96,stroke:#333,stroke-width:2px
-style K fill:#f96,stroke:#333,stroke-width:2px
+
 
 ```
 
