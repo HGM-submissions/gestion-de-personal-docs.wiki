@@ -10,7 +10,7 @@
 
 ***
 
-<¬ _**Volver a [[Bases de Datos]]**_
+<¬ _**Volver a [[Base de Datos]]**_
 
 ***
 
