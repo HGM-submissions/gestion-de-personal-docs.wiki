@@ -32,6 +32,6 @@ graph LR
 
 ***
 
-<¬ _**Volver a [[Diagramas de flujo]]**_
+<¬ _**Volver a [[Diseño del Sistema]]**_
 
 ***
