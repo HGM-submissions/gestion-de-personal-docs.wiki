@@ -1,27 +1,16 @@
 # Diagrama Entidad Relación:
 
-## ERD
+***
+### PlantUML
 
-```mermaid
-erDiagram
-    CAR ||--o{ NAMED-DRIVER : allows
-    CAR {
-        string registrationNumber PK
-        string make
-        string model
-        string[] parts
-    }
-    PERSON ||--o{ NAMED-DRIVER : is
-    PERSON {
-        string driversLicense PK "The license #"
-        string(99) firstName "Only 99 characters are allowed"
-        string lastName
-        string phone UK
-        int age
-    }
-    NAMED-DRIVER {
-        string carRegistrationNumber PK, FK
-        string driverLicence PK, FK
-    }
-    MANUFACTURER only one to zero or more CAR : makes
-```
+![Diagrama UML](https://www.plantuml.com/plantuml/png/fLLDQzj04BthLoo-10h-0pr5JLGQIefHHMafnOntnyc4rOnOhGubpd-lPt6x4b8CJc_sUxDlFlRDwhgF4EBG-gAuCXL7Sk2mBmhaIF6tgThE8pWnpuKnxmmvS_UbCJytdtyT_w_N2MHfTm7DjxA--LJM2O8ElISd4n1R83z170MqbeGdQ4IFU-7fuJtQHzWoM6e9EOgvBPjgn5ZX6222gcKE-mujWTUkjd-B_tWiNiaWVeOvx214Q3N5X7p98nbfNZ2MB52Blt2S3diRg4kzDTNtPYHsEohuJTKqG-2p9zDyyqWV9S2Mc2o9QUxkH-2UE2DuCiuhGwpnWVeOf1mSHGa4PofOrigbQSwlJNc_IHZOnJ697VACBiqJgPkwSU6Er838wlaFFvgg7EM-mH1fJpPvyqtvP_UVVI-xYAp4R2703LOzceYf_JOOMkhFp69vERfqxBKhpQB_Q-qhKwC7XVGb-lS4lHpMwyDXkd_lpIeICgvcORLuPJlfSSvErqP50kpW2GpoAFPmZ9Ndj24f27fwO2LW7ZGpj1u8fpOqpifSEjiooRkdWUE2zjH0kIbjyHIIBpNn-ZCU8qxOSfGLjkZKiPs4LL5S8plz4Fm1)
+
+[Ver Diagrama y Código](https://www.plantuml.com/plantuml/umla/fLLDQzj04BthLoo-10h-0pr5JLGQIefHHMafnOntnyc4rOnOhGubpd-lPt6x4b8CJc_sUxDlFlRDwhgF4EBG-gAuCXL7Sk2mBmhaIF6tgThE8pWnpuKnxmmvS_UbCJytdtyT_w_N2MHfTm7DjxA--LJM2O8ElISd4n1R83z170MqbeGdQ4IFU-7fuJtQHzWoM6e9EOgvBPjgn5ZX6222gcKE-mujWTUkjd-B_tWiNiaWVeOvx214Q3N5X7p98nbfNZ2MB52Blt2S3diRg4kzDTNtPYHsEohuJTKqG-2p9zDyyqWV9S2Mc2o9QUxkH-2UE2DuCiuhGwpnWVeOf1mSHGa4PofOrigbQSwlJNc_IHZOnJ697VACBiqJgPkwSU6Er838wlaFFvgg7EM-mH1fJpPvyqtvP_UVVI-xYAp4R2703LOzceYf_JOOMkhFp69vERfqxBKhpQB_Q-qhKwC7XVGb-lS4lHpMwyDXkd_lpIeICgvcORLuPJlfSSvErqP50kpW2GpoAFPmZ9Ndj24f27fwO2LW7ZGpj1u8fpOqpifSEjiooRkdWUE2zjH0kIbjyHIIBpNn-ZCU8qxOSfGLjkZKiPs4LL5S8plz4Fm1)
+
+
+***
+
+<¬ _**Volver a [[Bases de Datos]]**_
+
+***
+
