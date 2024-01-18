@@ -16,10 +16,6 @@ graph TD
     K -.->|No| L(Alerta: Datos Incompletos)
     K -.->|Sí| M(Actualizar Estado de Verificación)
     M -.-> D
-
-style A fill:#f9a,stroke:#333,stroke-width:2px
-style D fill:#9f6,stroke:#333,stroke-width:4px
-
 ```
 
 ***
