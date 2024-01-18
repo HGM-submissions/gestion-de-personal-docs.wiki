@@ -1,5 +1,5 @@
 ```mermaid
-graph LR
+graph TD
     A(Inicio) -->|Datos ingresados por el empleado| B(Verificación Automática)
     B --> C{¿Datos Válidos?}
     C -->|Sí| D[Fin: Datos Aceptados]
